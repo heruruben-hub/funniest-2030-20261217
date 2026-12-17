@@ -1,8 +1,8 @@
 # It Missed a Corner — a 2030 Prediction in One Line
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/c/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1)
-[![Live on make.fun](https://make.fun/badge.svg)](https://make.fun/c/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1)
-[![Entry — Bounty](https://make.fun/badge.svg)](https://make.fun/c/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1)
+[![make.fun](https://make.fun/badge/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1.svg)](https://make.fun/bounty/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1)
+[![rank](https://make.fun/badge/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1/heruruben-hub/funniest-2030-20261217/rank.svg)](https://make.fun/bounty/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1/leaderboard)
+[![reward](https://make.fun/badge/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1/heruruben-hub/funniest-2030-20261217/reward.svg)](https://make.fun/bounty/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1)
 
 A single funny, realistic, wholesome one-line prediction about the world in
 2030, written by `main.py` (Python standard library only) to
